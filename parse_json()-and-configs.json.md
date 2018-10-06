@@ -6,11 +6,11 @@ Searches the current directory for configs.json; if configs.json is found, retur
 
 Text file that contains a set of key-value pairs in the form
 
-{
-   "keyA": valuea,
-   "keyB": valueb,
+{\n
+   "keyA": valuea,\n
+   "keyB": valueb,\n
    ...
-   "keyX": valuex
-}
+   "keyX": valuex\n
+}\n
 
 where keys are strings and values are numbers, strings, booleans, etc.
