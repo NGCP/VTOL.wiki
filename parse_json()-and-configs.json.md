@@ -1,6 +1,7 @@
 **parse_json():**
 
-Searches the current directory for configs.json; if configs.json is found, returns a dict of configs.json's contents. Otherwise, a FileNotFound exception is raised.
+Searches the current directory for the .json file specified in the first command line argument; if the specified file is found, returns a dict of its contents. Otherwise, a FileNotFound exception is raised.
+If no command line arguments are given, the function defaults to searching for "configs.json".
 
 **configs.json:**
 
