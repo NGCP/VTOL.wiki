@@ -1,0 +1,1 @@
+Try your best to adhere to [PEP 8](https://www.python.org/dev/peps/pep-0008/). We won't be as strict as professional developers, but ensure that your code follows the most important rules (max line length and 4-tab spaces).
