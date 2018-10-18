@@ -64,7 +64,7 @@ of bad input.
 - POIs shall require an 'ack' response and will be continued to be sent until acknowledged
 
 
-## Complete message formatting
+### Complete message formatting
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'complete',  
     &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
@@ -76,7 +76,7 @@ of bad input.
 
 
 ## Other message types
-------
+
 ### Acknowledgment messages
 
 {  
