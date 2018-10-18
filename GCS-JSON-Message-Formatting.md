@@ -8,7 +8,8 @@ Format for the messages to be accepted by GCS
 Messages not conforming to the spec will be discarded, and the sender will be notified
 of bad input.
 
-====== Messages types ======
+# Message types
+======
 ## From GCS -> Vehicles
 
 
