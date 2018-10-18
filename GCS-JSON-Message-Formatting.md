@@ -9,7 +9,7 @@ Messages not conforming to the spec will be discarded, and the sender will be no
 of bad input.
 
 # Message types
-======
+
 ## From GCS -> Vehicles
 
 
