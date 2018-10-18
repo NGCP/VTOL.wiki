@@ -14,14 +14,14 @@ of bad input.
 
 
 ### Start message formatting:
-{
-   type: 'start',
-   vehicleType: //string with the vehicle type,
-   searchArea:
-      {
-         // Changes based on vehicle type
-      }
-}
+{  
+   type: 'start',  
+   vehicleType: //string with the vehicle type,  
+   searchArea:  
+      {  
+         // Changes based on vehicle type  
+      }  
+}  
 - Start shall require an 'ack' response and will be continued to be sent until acknowledged
 - For multirotor, searchArea will contain a point and two radii (one inner, one outer)
 
