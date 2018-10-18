@@ -1,6 +1,5 @@
 Format for the messages to be accepted by GCS
 
-
 1. All messages shall be in proper and valid JSON formatting.
 2. All messages shall be identified by a "type" field
 3. All messages shall contain the required information for the given type.
@@ -21,12 +20,12 @@ of bad input.
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Changes based on vehicle type  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}    
-}  
+}
 - Start shall require an 'ack' response and will be continued to be sent until acknowledged
 - For multirotor, searchArea will contain a point and two radii (one inner, one outer)
 
 
-### Pause message formatting: 
+### Pause message formatting:
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'pause',  
     &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: #Boolean // if true, GCS will continue sending message until a response arrives  
@@ -37,7 +36,7 @@ of bad input.
 ### Resume message formatting:
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'resume',  
-    &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: #Boolean // if true, GCS will continue sending message until a response arrives  
+    &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: boolean // if true, GCS will continue sending message until a response arrives  
 }
 - Resume shall require an 'ack' response and will be continued to be sent until acknowledged
 
@@ -78,7 +77,6 @@ of bad input.
 ## Other message types
 
 ### Acknowledgment messages
-
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'ack'  
     &nbsp;&nbsp;&nbsp;&nbsp;received: // type of message received being acknowledged  
@@ -93,8 +91,7 @@ of bad input.
 - Used to tell sender that message was in bad format/unreadable
 
 ------
-Sample mission op (with multirotor)
-
+####Sample mission op (with multirotor)
 1. GCS sends each vehicle with a quickscan role a start message.
    The vehicle type is "multirotor-quick"
 2. Vehicles will send update messages as they move
