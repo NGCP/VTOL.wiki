@@ -91,7 +91,7 @@ of bad input.
 - Used to tell sender that message was in bad format/unreadable
 
 ------
-####Sample mission op (with multirotor)
+###Sample mission op (with multirotor)
 1. GCS sends each vehicle with a quickscan role a start message.
    The vehicle type is "multirotor-quick"
 2. Vehicles will send update messages as they move
