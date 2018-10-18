@@ -8,9 +8,8 @@ Format for the messages to be accepted by GCS
 Messages not conforming to the spec will be discarded, and the sender will be notified
 of bad input.
 
-====== # Messages types ======
+====== Messages types ======
 ## From GCS -> Vehicles
-------
 
 
 ### Start message formatting:
@@ -43,7 +42,7 @@ of bad input.
 
 
 ## From Vehicle -> GCS
-------
+
 ### Update message formatting
 {
    type: 'update',
