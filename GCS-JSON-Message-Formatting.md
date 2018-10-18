@@ -15,7 +15,7 @@ of bad input.
 
 ### Start message formatting:
 {  
-    type: 'start',  
+    &nbsp;type: 'start',  
     vehicleType: //string with the vehicle type,  
     searchArea:  
         {  
