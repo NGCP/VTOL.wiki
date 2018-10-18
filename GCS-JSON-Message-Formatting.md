@@ -16,7 +16,7 @@ of bad input.
 ### Start message formatting:
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'start',  
-    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: //string with the vehicle type,  
+    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
     &nbsp;&nbsp;&nbsp;&nbsp;searchArea:  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Changes based on vehicle type  
@@ -29,7 +29,7 @@ of bad input.
 ### Pause message formatting: 
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'pause',  
-    &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: #Boolean //if true, GCS will continue sending message until a response arrives  
+    &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: #Boolean // if true, GCS will continue sending message until a response arrives  
 }
 - Pause shall require an 'ack' response and will be continued to be sent until acknowledged
 
@@ -37,7 +37,7 @@ of bad input.
 ### Resume message formatting:
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'resume',  
-    &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: #Boolean //if true, GCS will continue sending message until a response arrives  
+    &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: #Boolean // if true, GCS will continue sending message until a response arrives  
 }
 - Resume shall require an 'ack' response and will be continued to be sent until acknowledged
 
@@ -47,19 +47,19 @@ of bad input.
 ### Update message formatting
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'update',  
-    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: //string with the vehicle type,  
-    &nbsp;&nbsp;&nbsp;&nbsp;lat: //latitude,  
-    &nbsp;&nbsp;&nbsp;&nbsp;lng: //longitude,  
-    &nbsp;&nbsp;&nbsp;&nbsp;heading: //OPT, vehicle heading,  
-    &nbsp;&nbsp;&nbsp;&nbsp;battery: //OPT, battery level  
+    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
+    &nbsp;&nbsp;&nbsp;&nbsp;lat: // latitude,  
+    &nbsp;&nbsp;&nbsp;&nbsp;lng: // longitude,  
+    &nbsp;&nbsp;&nbsp;&nbsp;heading: // OPT, vehicle heading,  
+    &nbsp;&nbsp;&nbsp;&nbsp;battery: // OPT, battery level  
 }
 
 ### POI message formatting
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'POI',  
-    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: //string with the vehicle type,  
-    &nbsp;&nbsp;&nbsp;&nbsp;lat: //latitude,  
-    &nbsp;&nbsp;&nbsp;&nbsp;lng: //longitude  
+    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
+    &nbsp;&nbsp;&nbsp;&nbsp;lat: // latitude,  
+    &nbsp;&nbsp;&nbsp;&nbsp;lng: // longitude  
 }
 - POIs shall require an 'ack' response and will be continued to be sent until acknowledged
 
@@ -67,7 +67,7 @@ of bad input.
 ## Complete message formatting
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'complete',  
-    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: //string with the vehicle type,  
+    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
 }
 - Complete shall require an 'ack' response and will be continued to be sent until acknowledged
 
@@ -81,14 +81,14 @@ of bad input.
 
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'ack'  
-    &nbsp;&nbsp;&nbsp;&nbsp;received: //type of message received being acknowledged  
+    &nbsp;&nbsp;&nbsp;&nbsp;received: // type of message received being acknowledged  
 }
 - Used to acknowledge a reply request
 
 ### Bad messages
 {  
     &nbsp;&nbsp;&nbsp;&nbsp;type: 'badMessage'  
-    &nbsp;&nbsp;&nbsp;&nbsp;missing: //key in message that was attempted to retrieve, if any  
+    &nbsp;&nbsp;&nbsp;&nbsp;missing: // key in message that was attempted to retrieve, if any  
 }
 - Used to tell sender that message was in bad format/unreadable
 
