@@ -8,11 +8,12 @@ Format for the messages to be accepted by GCS
 Messages not conforming to the spec will be discarded, and the sender will be notified
 of bad input.
 
-==== Messages types ====
-# From GCS -> Vehicles
+====== # Messages types ======
+## From GCS -> Vehicles
+------
 
 
-start message formatting:
+### Start message formatting:
 {
    type: 'start',
    vehicleType: //string with the vehicle type,
@@ -25,7 +26,7 @@ start message formatting:
 - For multirotor, searchArea will contain a point and two radii (one inner, one outer)
 
 
-Pause message formatting:
+### Pause message formatting:
 {
    type: 'pause',
    replyRequest: #Boolean //if true, GCS will continue sending message until a response arrives
@@ -33,7 +34,7 @@ Pause message formatting:
 - Pause shall require an 'ack' response and will be continued to be sent until acknowledged
 
 
-Resume message formatting:
+### Resume message formatting:
 {
    type: 'resume',
    replyRequest: #Boolean //if true, GCS will continue sending message until a response arrives
@@ -41,7 +42,9 @@ Resume message formatting:
 - Resume shall require an 'ack' response and will be continued to be sent until acknowledged
 
 
-# From Vehicle -> GCS
+## From Vehicle -> GCS
+------
+### Update message formatting
 {
    type: 'update',
    vehicleType: //string with the vehicle type,
@@ -51,7 +54,7 @@ Resume message formatting:
    battery: //OPT, battery level
 }
 
-
+### POI message formatting
 {
    type: 'POI',
    vehicleType: //string with the vehicle type,
@@ -61,6 +64,7 @@ Resume message formatting:
 - POIs shall require an 'ack' response and will be continued to be sent until acknowledged
 
 
+## Complete message formatting
 {
    type: 'complete',
    vehicleType: //string with the vehicle type,
@@ -71,7 +75,9 @@ Resume message formatting:
 
 
 
-# Other message types
+## Other message types
+------
+### Acknowledgment messages
 
 {
    type: 'ack'
@@ -79,13 +85,14 @@ Resume message formatting:
 }
 - Used to acknowledge a reply request
 
+### Bad messages
 {
    type: 'badMessage'
    missing: //key in message that was attempted to retrieve, if any
 }
 - Used to tell sender that message was in bad format/unreadable
 
-
+------
 Sample mission op (with multirotor)
 
 1. GCS sends each vehicle with a quickscan role a start message.
