@@ -20,10 +20,10 @@ NOTE2: This formatting guide is a work in progress, and is subject to change. Pl
 ```
 {  
     type: 'start',  
-    jobType: // Job type. Must be a job that the vehicle is capable of accepting  
+    jobType: // job type. Must be a job that the vehicle is capable of accepting  
     missionInfo:  
     {  
-        // Changes based on vehicle type  
+        // changes based on vehicle type  
     }  
 }
 ```
