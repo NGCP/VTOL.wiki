@@ -1,97 +1,165 @@
 Format for the messages to be accepted by GCS
 
-1. All messages shall be in proper and valid JSON formatting.
+1. All messages shall be in proper and valid JSON.
 2. All messages shall be identified by a "type" field
-3. All messages shall contain the required information for the given type.
+3. All messages shall contain the required information for the message type.
 
 Messages not conforming to the spec will be discarded, and the sender will be notified
 of bad input.
 
-# Message types
+------
 
+NOTE: As of now, the messages are assumed to come from a known sender, as such, the vehicle does not need to send any additional information about its type after the initial connection message. This information should be tracked by the GCS.  
+
+NOTE2: This formatting guide is a work in progress, and is subject to change. Please check back regularly for updates.
+
+# Message types
 ## From GCS -> Vehicles
 
-
 ### Start message formatting:
+```
 {  
-    &nbsp;&nbsp;&nbsp;&nbsp;type: 'start',  
-    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
-    &nbsp;&nbsp;&nbsp;&nbsp;searchArea:  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Changes based on vehicle type  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}    
+    type: 'start',  
+    jobType: // Job type. Must be a job that the vehicle is capable of accepting  
+    missionInfo:  
+    {  
+        // Changes based on vehicle type  
+    }  
 }
-- Start shall require an 'ack' response and will be continued to be sent until acknowledged
-- For multirotor, searchArea will contain a point and two radii (one inner, one outer)
+```
+- Start shall require an `ack` response
+- jobType is a string of the job type that it will be performing.
+- For multirotor, missionInfo will contain:
+   - VTOL vehicles/quick search types: a point (lat, lon), inner radius, outer radius
+   - quadcopters / detailed search: a point (lat, lon)
+- More information needed for the other teams
+- If missionInfo is empty, the vehicle is set to be 'active' in the mission, but will not do anything until another message is sent to assign tasks
 
 
 ### Pause message formatting:
-{  
-    &nbsp;&nbsp;&nbsp;&nbsp;type: 'pause',  
-    &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: boolean // if true, GCS will continue sending message until a response arrives  
+```
+{
+    type: 'pause'
 }
-- Pause shall require an 'ack' response and will be continued to be sent until acknowledged
+```
+- Pause shall require an `ack` response
 
 
 ### Resume message formatting:
-{  
-    &nbsp;&nbsp;&nbsp;&nbsp;type: 'resume',  
-    &nbsp;&nbsp;&nbsp;&nbsp;replyRequest: boolean // if true, GCS will continue sending message until a response arrives  
+```
+{
+    type: 'resume'
 }
-- Resume shall require an 'ack' response and will be continued to be sent until acknowledged
+```
+- Resume shall require an `ack` response
+
+
+### Stop message formatting:
+```
+{
+    type: 'stop'
+}
+```
+- Stop shall require an `ack` response
+- Vehicle shall perform the necessary mission stop sequence
+- More specifically, this should 'deactivate' the current mission for the vehicle
+   - Vehicles are still considered to be active in the mission (even if they have completed their assigned tasks) until this message is sent.
+- Note that the vehicle should continue to send `update` information to the GCS
 
 
 ## From Vehicle -> GCS
 
-### Update message formatting
-{  
-    &nbsp;&nbsp;&nbsp;&nbsp;type: 'update',  
-    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
-    &nbsp;&nbsp;&nbsp;&nbsp;lat: // latitude,  
-    &nbsp;&nbsp;&nbsp;&nbsp;lon: // longitude,  
-    &nbsp;&nbsp;&nbsp;&nbsp;heading: // OPT, vehicle heading,  
-    &nbsp;&nbsp;&nbsp;&nbsp;battery: // OPT, battery level  
+### Update message formatting:
+```
+{
+    type: 'update',
+    vehicleType: // string with the vehicle type,
+    lat: // latitude,
+    lon: // longitude,
+    status: // see comments,
+    heading: // OPT, vehicle heading,
+    battery: // OPT, battery level,
+    errorMessage: // OPT, error message if in error state
 }
+```
+- Send information to GCS about the vehicle's vehicle status
+- The status shall be one of the following:
+   - 'ready'   : Mission not active, and not performing any tasks
+   - 'error'   : An error occurred. Vehicle is in an error state
+   - 'waiting' : Mission active, but there are no active tasks
+   - 'running' : Mission active, and actively performing assigned tasks
+- Battery must be a number 0 <= N <= 1
+- If a vehicle fails to send an update message in 20 seconds, the GCS will consider it "dead" and will reassign its task to another vehicle.
+   - If the vehicle reconnects after this grace period, the GCS will send it a `stop` message
 
-### POI message formatting
+
+### POI message formatting:
+```
 {  
-    &nbsp;&nbsp;&nbsp;&nbsp;type: 'POI',  
-    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
-    &nbsp;&nbsp;&nbsp;&nbsp;lat: // latitude,  
-    &nbsp;&nbsp;&nbsp;&nbsp;lon: // longitude  
+    type: 'POI',  
+    vehicleType: // string with the vehicle type,  
+    lat: // latitude,  
+    lon: // longitude  
 }
-- POIs shall require an 'ack' response and will be continued to be sent until acknowledged
+```
+- POIs shall require an `ack` response and will be continued to be sent until acknowledged
 
 
-### Complete message formatting
+### Complete message formatting:
+```
 {  
-    &nbsp;&nbsp;&nbsp;&nbsp;type: 'complete',  
-    &nbsp;&nbsp;&nbsp;&nbsp;vehicleType: // string with the vehicle type,  
+   type: 'complete'  
 }
-- Complete shall require an 'ack' response and will be continued to be sent until acknowledged
+```
+- Complete shall require an `ack` response and will be continued to be sent until acknowledged
+- Used to indicate that the vehicle has finished its current task and is awaiting new instruction
 
 
-
+### Connection message:
+```
+{
+    type: 'connect',  
+    vehicleType: // vehicle type,  
+    jobsAvailable: // [] list of all the possible jobs that the vehicle can accept  
+}
+```
+- Connection shall require an `ack` response.
+- Used to indicate that the vehicle is seeking to connect to the GCS
+   - This is used for dynamic connection to the GCS so that vehicles are automatically added to GCS
+- jobsAvailable will tell the GCS all the different tasks that the vehicle can accept
+   - In many cases, this should only be a list with a single item
 
 
 ## Other message types
 
-### Acknowledgment messages
+### Acknowledgement messages
+```
 {  
-    &nbsp;&nbsp;&nbsp;&nbsp;type: 'ack'  
-    &nbsp;&nbsp;&nbsp;&nbsp;received: // type of message received being acknowledged  
-}
+    type: 'ack',  
+    received: // type of message received being acknowledged  
+}  
+```
 - Used to acknowledge a reply request
+- Must respond with the type of message being ack'ed. This is so that the sender knows what message was ack'ed
 
-### Bad messages
+
+### Error messages
+```
 {  
-    &nbsp;&nbsp;&nbsp;&nbsp;type: 'badMessage'  
-    &nbsp;&nbsp;&nbsp;&nbsp;missing: // key in message that was attempted to retrieve, if any  
+    type: 'badMessage',  
+    missing: // key in message that was attempted to retrieve, if any   
 }
+```
 - Used to tell sender that message was in bad format/unreadable
+- Since the message could not be read, there may not be any information as to what the type of the original message was. For this reason, when a badMessage is sent, the following should happen:
+   1. Log an error on the vehicles (potentially with the last ~10 messages sent)
+   2. Log an error on the GCS with the original message text
+   3. Tell the user that a communication error happened that it could not recover from
+
+This may help with diagnosing whether the error happened to data errors in transmission, or if the device sent an invalid message.
 
 ------
-### Sample mission op (with multirotor)
+## Sample Mission Op (with multirotor)
 1. GCS sends each vehicle with a quickscan role a start message.
    The vehicle type is "multirotor-quick"
 2. Vehicles will send update messages as they move
