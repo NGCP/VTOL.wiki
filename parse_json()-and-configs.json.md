@@ -1,3 +1,7 @@
+configs.json serves as an input file for configurations for quick scan, such as what aspects of the program are simulated, the label of the vehicle, whether the program is being run on a quadcopter or VTOL, etc. If you are working with a parameter that should be an input to the entire quick scan program, add it to configs.json. At the beginning of quick scan, it will be parsed into a dictionary called configs. Then, access that dictionary in the area of code that you're working in to see the value of the parameter.
+
+Details on how these functions work:
+
 **parse_json():**
 
 Searches the current directory for the .json file specified in the first command line argument; if the specified file is found, returns a dict of its contents. Otherwise, a FileNotFound exception is raised.
