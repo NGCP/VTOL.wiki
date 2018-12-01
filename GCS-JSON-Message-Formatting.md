@@ -157,7 +157,7 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ```
 {  
     type: 'badMessage',  
-    missing: // key in message that was attempted to retrieve, if any   
+    error: // string describing error from parsing original message   
 }
 ```
 - Used to tell sender that message was in bad format/unreadable
