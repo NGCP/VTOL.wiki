@@ -1,7 +1,7 @@
 Format for the messages to be accepted by GCS
 
 1. All messages shall be in proper and valid JSON.
-2. All messages shall be identified by a "type" field
+2. All messages shall be identified by a "type" field.
 3. All messages shall contain the required information for the message type.
 
 Messages not conforming to the spec will be discarded, and the sender will be notified
@@ -11,7 +11,7 @@ of bad input.
 
 NOTE: As of now, the messages are assumed to come from a known sender, as such, the vehicle does not need to send any additional information about its type after the initial connection message. This information should be tracked by the GCS.  
 
-NOTE2: This formatting guide is a work in progress, and is subject to change. Please check back regularly for updates.
+NOTE2: This formatting guide is a work in progress and is subject to change. Please check back regularly for updates.
 
 # Message types
 ## From GCS -> Vehicles
@@ -21,19 +21,29 @@ NOTE2: This formatting guide is a work in progress, and is subject to change. Pl
 {  
     type: 'start',  
     jobType: // job type. Must be a job that the vehicle is capable of accepting  
-    missionInfo:  
-    {  
-        // changes based on vehicle type  
-    }  
 }
 ```
 - Start shall require an `ack` response
-- jobType is a string of the job type that it will be performing.
+- Vehicle shall perform necessary start sequence
+- jobType is a string of the job type that it will be performing (ex. quickScan, detailedSearch, etc.)
+- Set to "active" in mission but will not do anything until a task is assigned with a mission message
+
+
+### Mission message formatting:
+```
+{
+    type: 'addMission',
+    missionInfo:  
+    {  
+        // changes based on vehicle type  
+    }
+}
+```
+- Mission shall require an `ack` response
 - For multirotor, missionInfo will contain:
    - VTOL vehicles/quick search types: a point (lat, lon), inner radius, outer radius
-   - quadcopters / detailed search: a point (lat, lon)
+   - quadcopters/detailed search: a point (lat, lon)
 - More information needed for the other teams
-- If missionInfo is empty, the vehicle is set to be 'active' in the mission, but will not do anything until another message is sent to assign tasks
 
 
 ### Pause message formatting:
