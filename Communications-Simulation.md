@@ -11,3 +11,4 @@ Commands from the text file are read line by line. Each line should include the 
 2.0~{"type":"resume"}
 3.0~{"type":"stop"}
 ```
+More info about proper message formatting can be found on the [JSON Message Formatting](https://github.com/NGCP/VTOL/wiki/GCS-JSON-Message-Formatting) wiki page.
