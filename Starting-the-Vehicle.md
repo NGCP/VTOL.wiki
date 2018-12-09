@@ -1,5 +1,5 @@
 # Environment
-
+## Python
 Make sure that when you execute python, that you are running python2.7 and that you have installed all of the modules detailed in the modules wiki page.
 
 ## buad rate
