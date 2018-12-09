@@ -19,7 +19,7 @@ if the baudrate for the pixhawk on serial0 is 57600, change if necessary. Your t
 ## Pixhawk Colors
 Click [here](http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html) to see what the colors mean. 
 
-## Misc.
-If you want to perform a motor test, make sure that the rotors are off and the dx8 radio is turned on and the hardware safety switch has been turned off (hold the blinking red button).
+## Arming
+In order to properly arm the vehicle, make sure that the DX8 controller is on and that the hardware safety switch has been turned off.
 
 If the Pixhawk is blinking green by now, the drone should be ready to fly.
