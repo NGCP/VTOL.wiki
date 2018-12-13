@@ -18,7 +18,9 @@ dronekit-sitl copter --home=35.9835973,-95.8742309,0,180 --model=quad
 `
 Running mavproxy:
 `
+
 mavproxy.py --master tcp:127.0.0.1:5760 --out udp:127.0.0.1:14551 --out udp:127.0.0.1:14550
+
 `
 Running your script:
 `
