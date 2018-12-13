@@ -12,6 +12,7 @@ The only hardware you need for simulating your vehicle is your laptop.
 
 ## Software
 We will be using dronekit-sitl to simulate a vehicle. In order to simulate the vehicle, you need to run at least three commands.
+
 Instantiating a 'vehicle':
 
 `
