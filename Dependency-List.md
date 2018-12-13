@@ -39,3 +39,6 @@ To install, run `sudo pip2 install -U pymavlink`. It's recommended to be used in
 MAVProxy is a GC for UAV's. Find more information about it [here](https://ardupilot.github.io/MAVProxy/html/index.html). 
 
 To install, refer to [this installation page](https://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html). It has several dependencies - `wxPython`, `gnureadline`, `billiard`, `numpy pyparsing`. 
+
+## typing
+TODO
