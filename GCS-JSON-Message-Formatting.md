@@ -19,8 +19,8 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Start message formatting:
 ```
 {  
-    type: 'start',  
-    jobType: // job type. Must be a job that the vehicle is capable of accepting  
+    "type": "start",  
+    "jobType": // job type. Must be a job that the vehicle is capable of accepting  
 }
 ```
 - Start shall require an `ack` response
@@ -32,8 +32,8 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Mission message formatting:
 ```
 {
-    type: 'addMission',
-    missionInfo:  
+    "type": "addMission",
+    "missionInfo":  
     {  
         // changes based on vehicle type  
     }
@@ -49,7 +49,7 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Pause message formatting:
 ```
 {
-    type: 'pause'
+    "type": "pause"
 }
 ```
 - Pause shall require an `ack` response
@@ -58,7 +58,7 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Resume message formatting:
 ```
 {
-    type: 'resume'
+    "type": "resume"
 }
 ```
 - Resume shall require an `ack` response
@@ -67,7 +67,7 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Stop message formatting:
 ```
 {
-    type: 'stop'
+    "type": "stop"
 }
 ```
 - Stop shall require an `ack` response
@@ -82,22 +82,22 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Update message formatting:
 ```
 {
-    type: 'update',
-    vehicleType: // string with the vehicle type,
-    lat: // latitude,
-    lon: // longitude,
-    status: // see comments,
-    heading: // OPT, vehicle heading,
-    battery: // OPT, battery level,
-    errorMessage: // OPT, error message if in error state
+    "type": "update",
+    "vehicleType": // string with the vehicle type,
+    "lat": // latitude,
+    "lon": // longitude,
+    "status": // see comments,
+    "heading": // OPT, vehicle heading,
+    "battery": // OPT, battery level,
+    "errorMessage": // OPT, error message if in error state
 }
 ```
 - Send information to GCS about the vehicle's vehicle status
 - The status shall be one of the following:
-   - 'ready'   : Mission not active, and not performing any tasks
-   - 'error'   : An error occurred. Vehicle is in an error state
-   - 'waiting' : Mission active, but there are no active tasks
-   - 'running' : Mission active, and actively performing assigned tasks
+   - "ready"   : Mission not active, and not performing any tasks
+   - "error"   : An error occurred. Vehicle is in an error state
+   - "waiting" : Mission active, but there are no active tasks
+   - "running" : Mission active, and actively performing assigned tasks
 - Battery must be a number 0 <= N <= 1
 - If a vehicle fails to send an update message in 20 seconds, the GCS will consider it "dead" and will reassign its task to another vehicle.
    - If the vehicle reconnects after this grace period, the GCS will send it a `stop` message
@@ -106,10 +106,10 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### POI message formatting:
 ```
 {  
-    type: 'POI',  
-    vehicleType: // string with the vehicle type,  
-    lat: // latitude,  
-    lon: // longitude  
+    "type": "POI",  
+    "vehicleType": // string with the vehicle type,  
+    "lat": // latitude,  
+    "lon": // longitude  
 }
 ```
 - POIs shall require an `ack` response and will be continued to be sent until acknowledged
@@ -118,7 +118,7 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Complete message formatting:
 ```
 {  
-   type: 'complete'  
+   "type": "complete"  
 }
 ```
 - Complete shall require an `ack` response and will be continued to be sent until acknowledged
@@ -128,9 +128,9 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Connection message:
 ```
 {
-    type: 'connect',  
-    vehicleType: // vehicle type,  
-    jobsAvailable: // [] list of all the possible jobs that the vehicle can accept  
+    "type": "connect",  
+    "vehicleType": // vehicle type,  
+    "jobsAvailable": // [] list of all the possible jobs that the vehicle can accept  
 }
 ```
 - Connection shall require an `ack` response.
@@ -145,8 +145,8 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Acknowledgement messages
 ```
 {  
-    type: 'ack',  
-    received: // type of message received being acknowledged  
+    "type": "ack",  
+    "received": // type of message received being acknowledged  
 }  
 ```
 - Used to acknowledge a reply request
@@ -156,8 +156,8 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 ### Error messages
 ```
 {  
-    type: 'badMessage',  
-    error: // string describing error from parsing original message   
+    "type": "badMessage",  
+    "error": // string describing error from parsing original message   
 }
 ```
 - Used to tell sender that message was in bad format/unreadable
