@@ -84,6 +84,7 @@ NOTE2: This formatting guide is a work in progress and is subject to change. Ple
 {
     "type": "update",
     "vehicleType": // string with the vehicle type,
+    "role": // the role of the vehicle (quick scan, detailed search, ...)
     "lat": // latitude,
     "lon": // longitude,
     "status": // see comments,
