@@ -35,7 +35,7 @@ detailed_search_CV.CV()
 ```
 
 ## Plan to Complete: 
-1. refactor into separate quick scan and detailed search autonomy and CV files
+1. refactor into separate quick scan and detailed search autonomy and CV files - done
     1. AutonomyToCV, CVToAutonomy objects passed to both threads for communication
     2. initiate_CV needs to be an attribute in AutonomyToCV object 
     3. extracted_object needs to be an attribute in CVToAutonomy
@@ -45,8 +45,7 @@ detailed_search_CV.CV()
 4. comms_simmulated() - done
 5. callback function  
 6. update_thread() - done (maybe to be called update_status())
-7. move_to_POI() - move to lat,lon of POI
-8. orbit_POI() - move around POI
-9. update_POI() - send Mission Control JSON of scanned object
-10. CV team will take care of CV functions
-11. establish final architecture with completed functions
+7. orbit_POI() - move around POI
+8. update_POI() - send Mission Control JSON of scanned object
+9. CV team will take care of CV functions
+10. establish final architecture with completed functions
