@@ -12,9 +12,11 @@ To install, run `sudo pip install dronekit`, and ensure you're downloading using
 
 ## Xbee Python Library
 
-The Digi XBee Python library allows us to interact with our xbee radios. Find more information about it [here](https://github.com/digidotcom/python-xbee). 
+The Digi XBee Python library allows us to interact with our XBee radios. Find more information about it [here](https://github.com/digidotcom/python-xbee). 
 
-To install, run `pip install digi-xbee`. This is a Python 3 package, so ensure you aren't installing it from Python 2.7. 
+Note that we use a custom version that is compatible with Python 2.
+
+To install, run `pip install xbee` from the VTOL directory. 
 
 ## pySerial
 
