@@ -10,6 +10,8 @@ DroneKit allows us communicate with the vehicle over MAVLink and helps us get pa
 
 To install, run `sudo pip install dronekit`, and ensure you're downloading using Python 2.7, not Python 3.
 
+You also need the DroneKit simulator, dronekit_sitl: `sudo pip install dronekit_sitl`
+
 ## Xbee Python Library
 
 The Digi XBee Python library allows us to interact with our XBee radios. Find more information about it [here](https://github.com/digidotcom/python-xbee). Note that we use a custom version that is compatible with Python 2.
