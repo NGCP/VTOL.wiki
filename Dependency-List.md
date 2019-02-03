@@ -12,7 +12,7 @@ To install, run `sudo pip install dronekit`, and ensure you're downloading using
 
 You also need the DroneKit simulator, dronekit_sitl: `sudo pip install dronekit_sitl`
 
-## Xbee Python Library
+## NGCP's Xbee Python Library
 
 The Digi XBee Python library allows us to interact with our XBee radios. Find more information about it [here](https://github.com/digidotcom/python-xbee). Note that we use a custom version that is compatible with Python 2.
 
@@ -43,4 +43,4 @@ MAVProxy is a GC for UAV's. Find more information about it [here](https://ardupi
 To install, refer to [this installation page](https://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html). It has several dependencies - `wxPython`, `gnureadline`, `billiard`, `numpy pyparsing`. 
 
 ## typing
-TODO
+`pip install typing`
