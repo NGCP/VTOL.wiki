@@ -1,4 +1,4 @@
-In order to run quick_scan().py, there are a few dependencies we need to install beforehand. 
+In order to run quick_scan.py, there are a few dependencies we need to install beforehand. 
 
 ## Python 2.7
 
