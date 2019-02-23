@@ -1,3 +1,6 @@
-* Comms simulation
-* Use config file
-* Update thread
+- [x] Comm Simulation
+- [x] Implement config file
+- [x] Takeoff / landing behavior
+- [x] Handle "return' requests
+- [x] Flight status poll
+- [ ] Flight test
