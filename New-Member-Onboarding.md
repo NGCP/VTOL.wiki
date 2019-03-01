@@ -29,7 +29,7 @@ VTOL has multiple executables that share the same repository, because Quick Scan
 The entry point of the Quick Scan executable is quick_scan.py, which contains its main(). 
 Run `python quick_scan.py`. By default, the program will run quick scan with vehicle simulation and communications simulation turned on. Read the console output carefully and try to figure out what everything in the console output means.
 
-Now, look at main() in quick_scan() and read the code, following the programs execution until it ends. To understand the code, you may have to refer to these documentation pages:
+Now, look at main() in quick_scan() and read the code, following the program's execution until it ends. To understand the code, you may have to refer to these documentation pages:
 * [parse_json() and configs.json](https://github.com/NGCP/VTOL/wiki/parse_json()-and-configs.json)
 * [Communications Simulation](https://github.com/NGCP/VTOL/wiki/Communications-Simulation)
 * [Generate waypoints](https://github.com/NGCP/VTOL/wiki/generateWaypoints())
@@ -41,7 +41,7 @@ Once again, feel free to ask questions along the way.
 
 # Completing your first issue
 This is the final step where everything you've learned will be applied. 
-On the onboarding branch of our repository is an outdated version of VTOL. You will be implementing a feature that we've already implemented in the past, which is having the vehicle react to the "stop" and "pause" messages from the GCS.
+On the onboarding branch of our repository is a previous version of VTOL. You will be implementing a feature that we've already implemented in the past, which is having the vehicle react to the "stop" and "pause" messages from the GCS.
 
 On the onboarding branch, the callback function will set the stop and pause variables appropriately based on messages received from GCS. However, the vehicle does not react to them. You will need to change the code such that if a stop message is received, the vehicle will land in the spot that it initially took off it. If the vehicle receives a pause message, the vehicle will hover until it receives a resume message.
 
