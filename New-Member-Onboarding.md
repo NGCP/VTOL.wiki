@@ -1,0 +1,55 @@
+The purpose of this article is to introduce our technology stack and show you the prerequisite knowledge needed to start contributing to VTOL. 
+While working through this article, you will:
+1. Understand how to use git and GitHub
+2. Understand the overall project concept of VTOL and NGCP
+3. Setting up VTOL
+4. Understand the architecture of our code and how our software works
+5. Completing your first issue
+
+All five of these points are necessary requirements to become a member of our team.
+
+# Using git and GitHub
+Using version control systems like git are absolutely necessary. Unless you are already proficient in git (e.g. have used it in an internship) please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp.](https://github.com/kennyyu/bootcamp-git/wiki).
+
+# Understand the overall project concept of VTOL and NGCP
+Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and then the [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary). I recommend taking notes while you read these.
+
+Feel free to ask questions to make sure that you understand the project. When you're done, I may briefly verbally quiz you to make sure you know what we're working on.
+
+# Setting up VTOL
+1. Install Python 2.7 and make sure you can use pip for Python 2.7. If you already have Python 3 installed and type in pip in the terminal, you may be running pip for Python 3.
+2. Go to the [Dependency List](https://github.com/NGCP/VTOL/wiki/Dependency-List) and install everything there.
+3. Fork the repository and clone it (You may have skipped the git tutorial if you don't know what this means).
+
+# Understand the architecture
+First, verify that you understand every term in the glossary.
+Open up VTOL in a text editor (we recommend Visual Studio Code).
+VTOL has multiple executables that share the same repository, because Quick Scan, Detailed Search, and Guide share overlapping code. We'll go through Quick Scan in this tutorial.
+
+The entry point of the Quick Scan executable is quick_scan.py, which contains its main(). 
+Run `python quick_scan.py`. By default, the program will run quick scan with vehicle simulation and communications simulation turned on. Read the console output carefully and try to figure out what everything in the console output means.
+
+Now, look at main() in quick_scan() and read the code, following the programs execution until it ends. To understand the code, you may have to refer to these documentation pages:
+* [parse_json() and configs.json](https://github.com/NGCP/VTOL/wiki/parse_json()-and-configs.json)
+* [Communications Simulation](https://github.com/NGCP/VTOL/wiki/Communications-Simulation)
+* [Generate waypoints](https://github.com/NGCP/VTOL/wiki/generateWaypoints())
+* [takeoff, adds_mission, and land](https://github.com/NGCP/VTOL/wiki/takeoff(),-adds_mission(),-land())
+
+Unfortunately we don't have a wiki page on the callback function. You can read a little about what a callback function for radio communication is [here](https://xbplib.readthedocs.io/en/latest/user_doc/communicating_with_xbee_devices.html#receive-data).
+
+Once again, feel free to ask questions along the way.
+
+# Completing your first issue
+This is the final step where everything you've learned will be applied. 
+On the onboarding branch of our repository is an outdated version of VTOL. You will be implementing a feature that we've already implemented in the past, which is having the vehicle react to the "stop" and "pause" messages from the GCS.
+
+On the onboarding branch, the callback function will set the stop and pause variables appropriately based on messages received from GCS. However, the vehicle does not react to them. You will need to change the code such that if a stop message is received, the vehicle will land in the spot that it initially took off it. If the vehicle receives a pause message, the vehicle will hover until it receives a resume message.
+
+You can either do this for quick scan and detailed search.
+
+Make sure that you are following proper git practices; develop on a new branch on your fork. When you're done, make a pull request to the onboarding branch and I will review it.
+
+Solution: since this feature has already been implemented on the master branch, if you're stuck you can look back and see how we did it. I won't be linking to that commit because this is a good way for you to get familiarized with using GitHub.
+
+Once you're done with all of these steps, you'll be prepared to make valuable contributions to the team!
+
