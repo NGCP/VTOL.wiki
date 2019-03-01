@@ -12,8 +12,7 @@ All five of these points are necessary requirements to become a member of our te
 Using version control systems like git are absolutely necessary. Unless you are already proficient in git (e.g. have used it in an internship) please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp](https://github.com/kennyyu/bootcamp-git/wiki).
 
 # Understand the overall project concept of VTOL and NGCP
-First read NGCP's [concept of operations](https://docs.google.com/document/d/1mokPciFKRYtHuSEKhtnv32GBIwjKTN-WwfTiFK7_CCY/edit).
-Then read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and then the [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary). I recommend taking notes while you read these.
+Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and then the [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary). I recommend taking notes while you read these.
 
 Feel free to ask questions to make sure that you understand the project. When you're done, I may briefly verbally quiz you to make sure you know what we're working on.
 
