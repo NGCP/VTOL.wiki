@@ -9,7 +9,7 @@ While working through this article, you will:
 All five of these points are necessary requirements to become a member of our team.
 
 # Using git and GitHub
-Using version control systems like git are absolutely necessary. Unless you are already proficient in git (e.g. have used it in an internship) please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp.](https://github.com/kennyyu/bootcamp-git/wiki).
+Using version control systems like git are absolutely necessary. Unless you are already proficient in git (e.g. have used it in an internship) please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp](https://github.com/kennyyu/bootcamp-git/wiki).
 
 # Understand the overall project concept of VTOL and NGCP
 Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and then the [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary). I recommend taking notes while you read these.
@@ -17,9 +17,9 @@ Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and 
 Feel free to ask questions to make sure that you understand the project. When you're done, I may briefly verbally quiz you to make sure you know what we're working on.
 
 # Setting up VTOL
-1. Install Python 2.7 and make sure you can use pip for Python 2.7. If you already have Python 3 installed and type in pip in the terminal, you may be running pip for Python 3.
+1. Install Python 2.7 and make sure you can use pip for Python 2.7. If you already have Python 3 installed, type pip in the terminal to check which version you have, you may be running pip for Python 3. In that case, run pip2 instead of pip.
 2. Go to the [Dependency List](https://github.com/NGCP/VTOL/wiki/Dependency-List) and install everything there.
-3. Fork the repository and clone it (You may have skipped the git tutorial if you don't know what this means).
+3. Fork the repository and clone it (go back and complete the [git tutorial](https://github.com/kennyyu/bootcamp-git/wiki) if you don't know what this means).
 
 # Understand the architecture
 First, verify that you understand every term in the glossary.
