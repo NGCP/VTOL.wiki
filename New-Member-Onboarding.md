@@ -4,7 +4,7 @@ While working through this article, you will:
 2. Understand the overall project concept of VTOL and NGCP
 3. Setting up VTOL
 4. Understand the architecture of our code and how our software works
-5. Completing your first issue
+5. Complete your first issue
 
 All five of these points are necessary requirements to become a member of our team.
 
