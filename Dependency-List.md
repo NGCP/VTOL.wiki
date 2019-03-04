@@ -28,7 +28,7 @@ To install, run `pip install pyserial`.
 
 OpenCV is our computer vision library for the vehicle. Find more information [here](https://docs.opencv.org/3.4.1/). 
 
-To install, find the download link [here](https://www.opencv.org/opencv-3-4-1.html). 
+To install, run `pip install opencv-python` 
 
 ## pymavlink
 
