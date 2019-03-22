@@ -21,6 +21,20 @@ Feel free to ask questions to make sure that you understand the project. When yo
 2. Go to the [Dependency List](https://github.com/NGCP/VTOL/wiki/Dependency-List) and install everything there.
 3. Fork the repository and clone it (go back and complete the [git tutorial](https://github.com/kennyyu/bootcamp-git/wiki) if you don't know what this means).
 
+# Make your own simple autonomous vehicle script
+
+The most difficult concepts to understand are related to autonomous navigation - What are DroneKit, ArduPilot, PixHawk, MAVLink? How do they relate to each other? How do you use them?
+
+This (slightly modified) excerpt from DroneKit documentation that sums it up:
+
+> DroneKit-Python allows developers to create apps that run on an onboard companion computer and communicate with the ArduPilot flight controller **(in VTOL's case a PixHawk)** using a low-latency link. Onboard apps can significantly enhance the autopilot, adding greater intelligence to vehicle behaviour, and performing tasks that are computationally intensive or time-sensitive (for example, computer vision, path planning, or 3D modelling).
+
+> The API communicates with vehicles over MAVLink. It provides programmatic access to a connected vehicle’s telemetry, state and parameter information, and enables both mission management and direct control over vehicle movement and operations.
+
+The PixHawk flight controller is a piece of hardware on the VTOL that has access to its control system and navigation information (GPS, accelerometer, ...). The firmware running on the PixHawk is ArduPilot. Our software runs on a Raspberry Pi that is connected to the PixHawk, and they communicate with each other over MAVLink. DroneKit-Python provides an API for sending these MAVLink commands. These MAVLink commands allow us to directly control the autopilot firmware (ArduPilot) running on the vehicle.
+
+Now that you understand the idea, you can experiment with a simulated vehicle provided by DroneKit. Look at [this example](http://python.dronekit.io/examples/mission_basic.html) now. Read through every line of code except the functions get_location_metres and get_distance_metres. Run the code and examine the output. What is happening? How does ArduPilot and MAVLink fit into this?
+
 # Understand the architecture
 First, verify that you understand every term in the glossary.
 Open up VTOL in a text editor (we recommend Visual Studio Code).
