@@ -4,12 +4,23 @@ The VTOL is an aerial vehicle that can take off vertically as a quadcopter and t
 
 In the context of NGCP's search-and-rescue mission, the VTOL identifies the GPS locations of the target and the bullseye in which the care package will be dropped to. The VTOL then sends the location of the bullseye to Pomona's UAV and both locations to Pomona's UGV (Unmanned Ground Vehicle). The UAV drops the care package onto the bullseye and the UGV drives to the care package, picks it up, and brings it to the target. In summation, the VTOL is focused on searching and identification rather than object manipulation.
 
-The VTOL team develops and maintains two vehicles to accomplish this purpose. **Quick Scan** performs an initial scan of the entire search area. It takes images throughout this scan with a downward-facing camera and pieces them together using **Image Stitching** to create a full map of the search area.
-![Image Stitching](https://www.pyimagesearch.com/wp-content/uploads/2016/01/bryce_result_02.jpg)
-Image stitching example
+The VTOL team develops and maintains two vehicles to accomplish this purpose. **Quick Scan** flies throughout the search area and conducts an initial computer vision scan. It takes images throughout this scan with a downward-facing camera and pieces them together using **Image Stitching** to create a full map of the search area.
 
-Quick Scan then scans this map for **points of interest**. A point of interest (POI) is something that looks like a target, payload, or obstacle. POIs can be false positives and need to be verified via a detailed search. The quick scan communicates the locations of these POIs over radio to **Mission Control**, a web application running on the ground. Mission Control then distributes these POIs to detailed search vehicles.
+![](https://i.imgur.com/010FtcH.png)
 
-**Detailed Search** is a quadcopter and the second vehicle developed by the VTOL team. Detailed Search flies directly to each POI and hovers over it to perform a more detailed computer vision scan of the POI. This scan search verifies whether the POI is a false positive and finds descriptive features about the POI (length/width/height).
+![](https://i.imgur.com/gmU8uQV.png)
 
-Quick Scan and Detailed Search are both developed in this repository and will possibly share some overlapping code in the form of helper functions.
+It also scans for objects that are potentially the bullseye or target, called **points of interest**.
+
+These points of interest are then sent via radio to **Detailed Search**. Detailed Search is another program that the VTOL can run. In other words, it is another role VTOL role. Detailed Search flies directly to each POI and hovers over it to perform a more detailed computer vision scan of the POI. This scan search verifies whether the POI is a false positive and finds descriptive features about the POI (length/width/height).
+
+![](https://i.imgur.com/qyFtqcq.png)
+
+Quick Scan and Detailed Search are both developed in this repository and will possibly share some overlapping code in the form of helper functions. Depending on the needs of the mission and what hardware is available, we can either have one VTOL perform quick scan and then switch to detailed search or two VTOLs - one dedicated to quick scan and one dedicated to detailed search.
+
+Additionally, detailed search is intended to be able to navigate without GPS. Whenever the detailed search vehicle needs to find it's location, it will take a picture and compare that with the overall map that quick scan created. Based on this comparison (called "template matching" in computer vision), the location of the vehicle in a pixel coordinate system is known. Conversions between GPS coordinates and pixel coordinates can be done using trigonometry if the center GPS location of the map is known.
+
+![](https://i.imgur.com/QGg48Qp.jpg)
+Left - the overall map and identified location of detailed search
+
+Right - the image that detailed search takes.
