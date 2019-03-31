@@ -14,9 +14,11 @@ You also need the DroneKit simulator, dronekit_sitl: `sudo pip install dronekit_
 
 ## NGCP's Xbee Python Library
 
-The Digi XBee Python library allows us to interact with our XBee radios. Find more information about it [here](https://github.com/digidotcom/python-xbee). Note that we use a custom version that is compatible with Python 2.
+We use a modified version of Digi's XBee Library. You can install it with `pip install ngcp-xbee`.
 
-To install, run `pip install ngcp-xbee`.
+The API of this library is identical to Digi's library, so you can refer to Digi's [documentation](https://github.com/digidotcom/python-xbee).
+
+
 
 ## pySerial
 
