@@ -15,5 +15,9 @@
       `git clone https://github.com/ArduPilot/ardupilot.git`
 
 ## Configure Vagrant
-1. Within the ardupilot directory 
+1. Within the ardupilot directory add the following lines to your vagrantfile before the final "end"
+      > config.vm.network "forwarded_port", guest: 5760, host: 5760, protocol: "tcp"  
+      > config.vm.network "forwarded_port", guest: 5761, host: 5761, protocol: "tcp"  
+      > config.vm.network "forwarded_port", guest: 5762, host: 5762, protocol: "tcp"  
+      > config.vm.network "forwarded_port", guest: 5763, host: 5763, protocol: "tcp" 
 2.
