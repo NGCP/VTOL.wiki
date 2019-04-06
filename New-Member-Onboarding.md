@@ -3,8 +3,9 @@ While working through this article, you will:
 1. Understand how to use git and GitHub
 2. Understand the overall project concept of VTOL and NGCP
 3. Setting up VTOL
-4. Understand the architecture of our code and how our software works
-5. Complete your first issue
+4. Creating an autonomous vehicle
+5. Understand the architecture of our code and how our software works
+6. Complete your first issue
 
 All five of these points are necessary requirements to become a member of our team.
 
@@ -24,7 +25,7 @@ Feel free to ask questions to make sure that you understand the project. When yo
 2. Go to the [Dependency List](https://github.com/NGCP/VTOL/wiki/Dependency-List) and install everything there.
 3. Fork the repository and clone it (go back and complete the [git tutorial](https://github.com/kennyyu/bootcamp-git/wiki) if you don't know what this means).
 
-# Make your own simple autonomous vehicle script
+# 4. Make your own simple autonomous vehicle script
 
 The most difficult concepts to understand are related to autonomous navigation - What are DroneKit, ArduPilot, PixHawk, MAVLink? How do they relate to each other? How do you use them?
 
@@ -38,7 +39,7 @@ The PixHawk flight controller is a piece of hardware on the VTOL that has access
 
 Now that you understand the idea, you can experiment with a simulated vehicle provided by DroneKit. Look at [this example](http://python.dronekit.io/examples/mission_basic.html) now. Read through every line of code except the functions get_location_metres and get_distance_metres. Run the code and examine the output. What is happening? How does ArduPilot and MAVLink fit into this?
 
-# 4. Understand the architecture
+# 5. Understand the architecture
 First, verify that you understand every term in the glossary.
 Open up VTOL in a text editor (we recommend Visual Studio Code).
 VTOL has multiple executables that share the same repository, because Quick Scan, Detailed Search, and Guide share overlapping code. We'll go through Quick Scan in this tutorial.
@@ -56,7 +57,7 @@ Unfortunately we don't have a wiki page on the callback function. You can read a
 
 Once again, feel free to ask questions along the way.
 
-# 5. Completing your first issue
+# 6. Completing your first issue
 This is the final step where everything you've learned will be applied. 
 On the onboarding branch of our repository is a previous version of VTOL. You will be implementing a feature that we've already implemented in the past, which is having the vehicle react to the "stop" and "pause" messages from the GCS.
 
