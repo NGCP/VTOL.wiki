@@ -8,15 +8,18 @@ While working through this article, you will:
 
 All five of these points are necessary requirements to become a member of our team.
 
-# Using git and GitHub
+# 0. Install slack on mobile
+Find Slack in the app store/play store and install it on your phone. Turn notifications on. Remind me (the team lead) to add you to the slack channel if I haven't already. If you're working through this document outside of a meeting you can message us any questions you have either through direct message or a group channel.
+
+# 1. Using git and GitHub
 Using version control systems like git are absolutely necessary in any collaborative project. Unless you are already proficient in git (e.g. have used it in an internship) please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp](https://github.com/kennyyu/bootcamp-git/wiki).
 
-# Understand the overall project concept of VTOL and NGCP
+# 2. Understand the overall project concept of VTOL and NGCP
 Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and then the [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary). I recommend taking notes while you read these.
 
 Feel free to ask questions to make sure that you understand the project. When you're done, I may briefly verbally quiz you to make sure you know what we're working on.
 
-# Setting up VTOL
+# 3. Setting up VTOL
 1. Install Python 2.7 and make sure you can use pip for Python 2.7. If you already have Python 3 installed, type pip in the terminal to check which version you have, you may be running pip for Python 3. In that case, run pip2 instead of pip.
 2. Go to the [Dependency List](https://github.com/NGCP/VTOL/wiki/Dependency-List) and install everything there.
 3. Fork the repository and clone it (go back and complete the [git tutorial](https://github.com/kennyyu/bootcamp-git/wiki) if you don't know what this means).
@@ -35,7 +38,7 @@ The PixHawk flight controller is a piece of hardware on the VTOL that has access
 
 Now that you understand the idea, you can experiment with a simulated vehicle provided by DroneKit. Look at [this example](http://python.dronekit.io/examples/mission_basic.html) now. Read through every line of code except the functions get_location_metres and get_distance_metres. Run the code and examine the output. What is happening? How does ArduPilot and MAVLink fit into this?
 
-# Understand the architecture
+# 4. Understand the architecture
 First, verify that you understand every term in the glossary.
 Open up VTOL in a text editor (we recommend Visual Studio Code).
 VTOL has multiple executables that share the same repository, because Quick Scan, Detailed Search, and Guide share overlapping code. We'll go through Quick Scan in this tutorial.
@@ -53,7 +56,7 @@ Unfortunately we don't have a wiki page on the callback function. You can read a
 
 Once again, feel free to ask questions along the way.
 
-# Completing your first issue
+# 5. Completing your first issue
 This is the final step where everything you've learned will be applied. 
 On the onboarding branch of our repository is a previous version of VTOL. You will be implementing a feature that we've already implemented in the past, which is having the vehicle react to the "stop" and "pause" messages from the GCS.
 
