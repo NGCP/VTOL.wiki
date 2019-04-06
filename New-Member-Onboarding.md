@@ -7,7 +7,7 @@ While working through this article, you will:
 5. Understand the architecture of our code and how our software works
 6. Complete your first issue
 
-All five of these points are necessary requirements to become a member of our team.
+All six of these points are necessary requirements to become a member of our team.
 
 # 0. Install slack on mobile
 Find Slack in the app store/play store and install it on your phone. Turn notifications on. Remind me (the team lead) to add you to the slack channel if I haven't already. If you're working through this document outside of a meeting you can message us any questions you have either through direct message or a group channel.
