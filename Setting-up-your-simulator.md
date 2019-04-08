@@ -22,5 +22,5 @@
 
 ## Launching your simulator
 
-1. Launch your virtual machine `vagrant up`
+1. Launch your virtual machine `vagrant up` from within the ardupilot/Tools/vagrant directory
 2. Start your simulator `vagrant ssh -c "sim_vehicle.py -j 2 -v ArduCopter"`
