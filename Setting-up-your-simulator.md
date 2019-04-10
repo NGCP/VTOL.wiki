@@ -20,7 +20,8 @@
       `git submodule update --init --recursive`  
       `exit`
 
-## Launching your simulator
+## Launching VTOL simulator
 
-1. Launch your virtual machine `vagrant up` from within the ardupilot/Tools/vagrant directory
-2. Start your simulator `vagrant ssh -c "sim_vehicle.py -j 2 -v ArduCopter"`
+1. Run `vagrant up` in the ardupilot directory
+2. cd into ArduPlane
+3. `sim_vehicle.py -j4 -f quadplane --console --map`
