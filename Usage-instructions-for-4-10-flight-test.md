@@ -1,4 +1,4 @@
-1. Conduct the manual flight test.
+1. Conduct the manual flight test. If hover, transition, and fixed wing flight work, then continue.
 
 2. The Raspberry Pi is plugged into the Pixhawk in the appropriate way. If you unplug them, put them back in the same way.
 
