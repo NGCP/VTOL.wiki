@@ -18,4 +18,4 @@ Image if you forget:
 
 ## If something does not work in the manual flight test:
 
-Take the propellers off, plug the raspberry pi into the pixhawk, wait for the pixhawk to flash green, then power the raspberry pi on. Wait a minute to verify that the spin. This will let me know whether the raspberry pi can successfully connect to the vehicle and control it.
+Take the propellers off, plug the raspberry pi into the pixhawk, wait for the pixhawk to flash green, then power the raspberry pi on. Wait a minute to verify that the motors spin. This will let me know whether the raspberry pi can successfully connect to the vehicle and control it.
