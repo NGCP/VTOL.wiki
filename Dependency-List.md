@@ -46,3 +46,15 @@ To install, refer to [this installation page](https://ardupilot.github.io/MAVPro
 
 ## typing
 `pip install typing`
+
+# Tools
+
+Here are the tools that we use for development. They may or may not be necessary depending on what you're working on. The team lead should be familiar with every tool.
+
+## 3DR Solo mobile app
+
+## QGroundControl
+
+## XCTU
+
+## FlightGear simulator
