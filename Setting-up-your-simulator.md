@@ -24,4 +24,4 @@
 
 1. Run `vagrant up` in the ardupilot directory
 2. cd into ArduPlane
-3. `sim_vehicle.py -j4 -f quadplane --console --map`
+3. vagrant ssh -c "sim_vehicle.py -j 2 -v ArduCopter"
