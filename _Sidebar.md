@@ -7,14 +7,16 @@
 * [Dronekit mission_basic.py](https://github.com/NGCP/VTOL/wiki/Dronekit---mission_basic.py)
 * [Continuous Integration with Travis](https://github.com/NGCP/VTOL/wiki/Continuous-Integration-with-Travis)
 * [Engineering Requirements](https://github.com/NGCP/VTOL/wiki/Engineering-Requirements)
+* [Test Hierarchy](https://github.com/NGCP/VTOL/wiki/Test-Hierarchy)
 * [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary)
 
 ### Tutorials
 * [New Member Onboarding](https://github.com/NGCP/VTOL/wiki/New-Member-Onboarding)
+* [Using git and GitHub](https://github.com/NGCP/VTOL/wiki/Using-git-and-github)
 * [Pixhawk and Raspberry Pi Setup](https://github.com/NGCP/VTOL/wiki/Pixhawk-and-Raspberry-Pi-Setup)
 * [Starting the Vehicle](https://github.com/NGCP/VTOL/wiki/Starting-the-Vehicle)
 * [Example Send and Receive](https://github.com/NGCP/VTOL/wiki/Example-Send-and-Receive)
-* [Using git and GitHub](https://github.com/NGCP/VTOL/wiki/Using-git-and-github)
+* [Setting up your simulator](https://github.com/NGCP/VTOL/wiki/Setting-up-your-simulator)
 * [Editing the crontab](https://github.com/NGCP/VTOL/wiki/Editing-the-crontab)
 
 ### Function Documentation
