@@ -21,8 +21,6 @@
       `exit`
 
 ## Launching VTOL simulator
-
-1. Run `vagrant up` in the ardupilot directory
-2. `vagrant ssh`
-3. `cd` into ArduPlane
-4. `sim_vehicle.py -l  35.328423,-120.752505,580,0 -j4 -f quadplane --console --map`
+1. `vagrant ssh`
+2. `cd` into ArduPlane
+3. `sim_vehicle.py -l  35.328423,-120.752505,580,0 -j4 -f quadplane --console --map`
