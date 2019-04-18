@@ -1,4 +1,4 @@
-## If hover, transition, and fixed wing flight work in a manual flight test:
+## If hover, transition, and fixed wing flight work in a manual flight test...
 1. Plug a USB cable into the Pixhawk's microUSB port. Plug the other end into one of the Raspberry Pi's USB ports (I tested with the top left but it should work with any USB port). Ensure that the Raspberry Pi is not powered. 
 
 2. Turn the RC controller on, power the VTOL, ensure that the Pixhawk is flashing green, hold down the little button to turn off the throttle failsafe (wait for the solid red color), put the VTOL in the quadcopter flight mode (the middle flight mode on the RC controller currently, flight mode 1). The VTOL should be armable by an RC controller just like a manual flight (but don't arm it).
