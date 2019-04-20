@@ -8,6 +8,7 @@
 * [Continuous Integration with Travis](https://github.com/NGCP/VTOL/wiki/Continuous-Integration-with-Travis)
 * [Engineering Requirements](https://github.com/NGCP/VTOL/wiki/Engineering-Requirements)
 * [Test Hierarchy](https://github.com/NGCP/VTOL/wiki/Test-Hierarchy)
+* [Style Guide](https://github.com/NGCP/VTOL/wiki/Style-Guide)
 * [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary)
 
 ### Tutorials
