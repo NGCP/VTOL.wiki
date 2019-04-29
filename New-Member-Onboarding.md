@@ -13,7 +13,9 @@ All six of these points are necessary requirements to become a member of our tea
 Find Slack in the app store/play store and install it on your phone. Turn notifications on. Remind me (the team lead) to add you to the slack channel if I haven't already. If you're working through this document outside of a meeting you can message us any questions you have either through direct message or a group channel.
 
 # 1. Using git and GitHub
-Using version control systems like git are absolutely necessary in any collaborative project. Unless you are already proficient in git (e.g. have used it in an internship) please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp](https://github.com/kennyyu/bootcamp-git/wiki).
+Using version control systems like git are absolutely necessary in any collaborative project. Unless you are already proficient in git please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp](https://github.com/kennyyu/bootcamp-git/wiki).
+
+Proficiency in git means that you have experience using version control _in a collaborative project_. If you've only used `git add`, `git commit`, `git push`, do the git bootcamp.
 
 # 2. Understand the overall project concept of VTOL and NGCP
 Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and then the [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary). I recommend taking notes while you read these.
