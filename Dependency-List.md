@@ -1,20 +1,20 @@
 In order to run quick_scan.py, there are a few dependencies we need to install beforehand. 
 
-## Python 2.7
+## Python 3.7
 
-This is the version of Python we use. You can access the download page [here](https://www.python.org/download/releases/2.7/).
+This is the version of Python we use. You can access the download page [here](https://www.python.org/downloads/).
 
 ## DroneKit
 
 DroneKit allows us communicate with the vehicle over MAVLink and helps us get parameters like state information, vehicle movement, etc. You can find documentation [here](http://python.dronekit.io/about/overview.html). 
 
-To install, run `sudo pip install dronekit`, and ensure you're downloading using Python 2.7, not Python 3.
+To install, run `sudo pip3 install dronekit`, and ensure you're downloading using Python 3.7, not Python 2.
 
-You also need the DroneKit simulator, dronekit_sitl: `sudo pip install dronekit-sitl`
+You also need the DroneKit simulator, dronekit_sitl: `sudo pip3 install dronekit-sitl`
 
 ## NGCP's Xbee Python Library
 
-We use a modified version of Digi's XBee Library. You can install it with `pip install ngcp-xbee`.
+We use the Digi-XBee Library. You can install it with `pip3 install digi-xbee`.
 
 The API of this library is identical to Digi's library, so you can refer to Digi's [documentation](https://github.com/digidotcom/python-xbee).
 
@@ -30,7 +30,7 @@ To install, run `pip install pyserial`.
 
 OpenCV is our computer vision library for the vehicle. Find more information [here](https://docs.opencv.org/3.4.1/). 
 
-To install, run `pip install opencv-python` 
+To install, run `pip3 install opencv-python` 
 
 ## pymavlink
 
