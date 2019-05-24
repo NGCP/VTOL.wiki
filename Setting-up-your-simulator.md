@@ -39,8 +39,8 @@
 
 
 ## Start you sim
-`./build/sitl/bin/arducopter -M QuadCopter`
-connect to your sim over tcp port 5760  
+`./build/sitl/bin/arducopter -M QuadCopter`   
+connect to your sim over tcp port 5760   
 disable preflight checks using QGroundControl Vehicle Setup => safety (You may need to set you airframe as well)
 
 
