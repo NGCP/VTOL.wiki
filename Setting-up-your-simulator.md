@@ -1,8 +1,7 @@
-# Setting up a [Dronekit-SITL](https://github.com/dronekit/dronekit-sitl) simulator
+# Setting up an [Ardupilot](https://github.com/dronekit/dronekit-sitl) simulator
 
 ## Prerequisites
-1. Install dronekit-sitl `pip3 install dronekit-sitl`
-2. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot)
+1. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot)
 
 ## Compiling the binary
 0. Within your clone of ardupilot
