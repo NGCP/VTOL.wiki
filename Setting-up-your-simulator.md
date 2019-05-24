@@ -1,4 +1,4 @@
-# Setting up an [Ardupilot](https://github.com/dronekit/dronekit-sitl) simulator
+# Setting up an [Ardupilot](https://github.com/dronekit/dronekit-sitl) simulator (easier)
 
 ## Prerequisites
 1. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot)
