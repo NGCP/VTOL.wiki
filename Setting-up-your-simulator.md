@@ -32,3 +32,14 @@
 1. Install dronekit-sitl `pip3 install dronekit-sitl`
 2. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot)
 
+## Compiling the binary
+0. Within you copy of ardupilot
+1. Set vehicle to SITL `./waf configure --board sitl`
+2. Compile desired vehicle `./waf copter`
+
+
+## Start you sim
+`./build/sitl/bin/arducopter -M QuadCopter`
+disable preflight checks using QGroundControl Vehicle Setup => safety (You may need to set you airframe as well)
+
+
