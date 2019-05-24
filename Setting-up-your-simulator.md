@@ -5,7 +5,7 @@
 2. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot)
 
 ## Compiling the binary
-0. Within you copy of ardupilot
+0. Within your clone of ardupilot
 1. Set vehicle to SITL `./waf configure --board sitl`
 2. Compile desired vehicle `./waf copter`
 
