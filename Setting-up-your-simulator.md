@@ -24,3 +24,11 @@
 1. `vagrant ssh`
 2. `cd` into ArduPlane
 3. `sim_vehicle.py -l  35.328423,-120.752505,580,0 -j4 -f quadplane --console --map`
+
+
+# Setting up a [Dronekit-SITL](https://github.com/dronekit/dronekit-sitl) simulator
+
+## Prerequisites
+1. Install dronekit-sitl `pip3 install dronekit-sitl`
+2. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot)
+
