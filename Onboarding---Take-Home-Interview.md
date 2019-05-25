@@ -1,4 +1,8 @@
-The purpose of this article is to introduce our technology stack and show you the prerequisite knowledge needed to start contributing to VTOL. 
+Welcome to the VTOL project! This article combines the processes of interviewing candidates for the VTOL team and bringing up to speed with the technology that we work on.
+
+## What is a take-home interview?
+Traditional interviews for joining a club usually try to gauge a student's willingness to learn and interest in the project by asking them verbal questions. This take-home interview accomplishes the same goal but allows you to work at your own pace and actually put your skills to use. You can use google, ask us questions if you get stuck, ask other people taking the take-home interview for help, take an entire month to finish it, etc. As long you get it done, you know enough to be a valuable member of our team.
+
 While working through this article, you will:
 1. Understand how to use git and GitHub
 2. Understand the overall project concept of VTOL and NGCP
@@ -20,7 +24,7 @@ Proficiency in git means that you have experience using version control _in a co
 # 2. Understand the overall project concept of VTOL and NGCP
 Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and then the [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary). I recommend taking notes while you read these.
 
-Feel free to ask questions to make sure that you understand the project. When you're done, I may briefly verbally quiz you to make sure you know what we're working on.
+Feel free to ask questions to make sure that you understand the project. When you're done, we may briefly verbally quiz you to make sure you know what we're working on.
 
 # 3. Setting up VTOL
 1. Install Python 2.7 and make sure you can use pip for Python 2.7. If you already have Python 3 installed, type pip in the terminal to check which version you have, you may be running pip for Python 3. In that case, run pip2 instead of pip.
@@ -63,13 +67,15 @@ Once again, feel free to ask questions along the way.
 This is the final step where everything you've learned will be applied. 
 On the onboarding branch of our repository is a previous version of VTOL. You will be implementing a feature that we've already implemented in the past, which is having the vehicle react to the "stop" and "pause" messages from the GCS.
 
-On the onboarding branch, the callback function will set the stop and pause variables appropriately based on messages received from GCS. However, the vehicle does not react to them. You will need to change the code such that if a stop message is received, the vehicle will land in the spot that it initially took off it. If the vehicle receives a pause message, the vehicle will hover until it receives a resume message.
+On the onboarding branch, the callback function will set the stop and pause variables appropriately based on messages received from GCS. However, the vehicle does not react to them. You will need to change the code such that if a stop message is received, the vehicle will land in the spot that it initially took off at. If the vehicle receives a pause message, the vehicle will hover in the same location/altitude until it receives a resume message.
 
 You can either do this for quick scan and detailed search.
 
 Make sure that you are following proper git practices; develop on a new branch on your fork. When you're done, make a pull request to the onboarding branch and I will review it.
 
-Solution: since this feature has already been implemented on the master branch, if you're stuck you can look back and see how we did it. I won't be linking to that commit because this is a good way for you to get familiarized with using GitHub.
+Solution: since this feature has already been implemented on the master branch, if you're stuck you can look back and see how we did it.  I won't be linking to that commit because this is a good way for you to get familiarized with navigating pull requests, issues, and commits on GitHub.
 
 Once you're done with all of these steps, you'll be prepared to make valuable contributions to the team!
 
+# 7. Bonus onboarding
+This isn't part of the minimum 
