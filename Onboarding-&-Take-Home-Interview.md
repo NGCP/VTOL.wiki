@@ -1,4 +1,4 @@
-Welcome to the VTOL project! This article combines the processes of interviewing candidates for the VTOL team and bringing up to speed with the technology that we work on.
+Welcome to the VTOL project! This article combines the processes of interviewing candidates for the VTOL team and bringing them up to speed with the technology that we work on.
 
 ## What is a take-home interview?
 Traditional interviews for joining a club usually try to gauge a student's willingness to learn and interest in the project by asking them verbal questions. This take-home interview accomplishes the same goal but allows you to work at your own pace and actually put your skills to use. You can use google, ask us questions if you get stuck, ask other people taking the take-home interview for help, take an entire month to finish it, etc. As long you get it done, you know enough to be a valuable member of our team.
