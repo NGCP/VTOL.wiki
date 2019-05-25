@@ -3,6 +3,11 @@ Welcome to the VTOL project! This article combines the processes of interviewing
 ## What is a take-home interview?
 Traditional interviews for joining a club usually try to gauge a student's willingness to learn and interest in the project by asking them verbal questions. This take-home interview accomplishes the same goal but allows you to work at your own pace and actually put your skills to use. You can use google, ask us questions if you get stuck, ask other people taking the take-home interview for help, take an entire month to finish it, etc. As long you get it done, you know enough to be a valuable member of our team.
 
+Additionally, we usually receive a large influx of prospective members at the beginning of each academic year. With upwards of 30 candidates, it is not logistically possible to personally teach each person prerequisite programming knowledge without severely hindering productivity. Therefore, this article is necessary to streamline the process of working with prospective members.
+
+### Am I experienced enough to be part of VTOL?
+We value your potential knowledge, not what you currently know. If you don't have enough knowledge to complete this document right now, but are willing to research the topics that you don't know about to eventually finish the document, you are the ideal candidate for our team.
+
 While working through this article, you will:
 1. Understand how to use git and GitHub
 2. Understand the overall project concept of VTOL and NGCP
@@ -75,7 +80,8 @@ Make sure that you are following proper git practices; develop on a new branch o
 
 Solution: since this feature has already been implemented on the master branch, if you're stuck you can look back and see how we did it.  I won't be linking to that commit because this is a good way for you to get familiarized with navigating pull requests, issues, and commits on GitHub.
 
-Once you're done with all of these steps, you'll be prepared to make valuable contributions to the team!
+Once you're done with all of these steps, you'll be prepared to make valuable contributions to our team.
 
-# 7. Bonus onboarding
-This isn't part of the minimum 
+# 7. Optional - Set up the real simulator
+This is past the minimum to be part of the team but you'll probably have to get this done eventually anyway.
+Follow the steps in this [guide](https://github.com/NGCP/VTOL/wiki/Setting-up-your-simulator) to run quick scan with the master version of ArduCopter.
