@@ -1,22 +1,30 @@
-# Setting up an [Ardupilot](https://github.com/dronekit/dronekit-sitl) simulator (easier)
+We have two methods of setting up a simulator of ArduPilot's master branch. The first method is easier. The second method should be used if you cannot get the first method to work.
 
-## Prerequisites
-1. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot)
+# Method 1: Setting up [Ardupilot](https://github.com/dronekit/dronekit-sitl) simulator (easier)
+
+## Prerequisites for Windows users
+1. Install and launch the [Ubuntu subsystem](https://www.microsoft.com/store/productId/9NBLGGH4MSV6).
+In the Ubuntu terminal,
+2. sudo apt install g++
+3. sudo apt-get install python2.7
+4. sudo apt install python-pip
+5. pip install future
+Proceed to compiling the binary
 
 ## Compiling the binary
-0. Within your clone of ardupilot
+1. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot). Cd into it.
 1. Set vehicle to SITL `./waf configure --board sitl`
 2. Compile desired vehicle `./waf copter`
 
-
 ## Start you sim
 `./build/sitl/bin/arducopter -M QuadCopter`   
-connect to your sim over tcp port 5760   
-disable preflight checks using QGroundControl Vehicle Setup => safety (You may need to set you airframe as well)
+The vehicle can be connected to over TCP at port 5760. 
+1. Open QGroundControl. Go to Comm Links and add a TCP connection to 127.0.0.1, port 5760.
+2. QGroundControl will now connect to your simulated vehicle. In the vehicle settings (tab with cog wheel icon), go to Airframe and ensure that frame class is a Quad and the frame type is X.
+3. Go to Safety and make sure none of the arming checks are checkedc.
+4. Now the simulated vehicle is ready to fly with DroneKit. Execute whichever python script you need. The connection string that your script uses should be ""tcp:127.0.0.1:5763" if you still have QGroundControl connected to the vehicle, otherwise "tcp:127.0.0.1:5760."
 
-
-
-# Setting up a [Vagrant](https://www.vagrantup.com/intro/index.html) simulator
+# Method 2: Setting up a [Vagrant](https://www.vagrantup.com/intro/index.html) simulator
 
 ## Prerequisites
 1. Git  
