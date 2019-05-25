@@ -11,7 +11,7 @@ We value your potential knowledge, not what you currently know. If you don't hav
 While working through this article, you will:
 1. Understand how to use git and GitHub
 2. Understand the overall project concept of VTOL and NGCP
-3. Setting up VTOL
+3. Set up the VTOL repository
 4. Creating an autonomous vehicle
 5. Understand the architecture of our code and how our software works
 6. Complete your first issue
