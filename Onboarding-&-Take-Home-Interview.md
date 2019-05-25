@@ -1,7 +1,7 @@
 Welcome to the VTOL project! This article combines the processes of interviewing candidates for the VTOL team and bringing them up to speed with the technology that we work on.
 
 ## What is a take-home interview?
-Traditional interviews for joining a club usually try to gauge a student's willingness to learn and interest in the project by asking them verbal questions. This take-home interview accomplishes the same goal but allows you to work at your own pace and actually put your skills to use. You can use google, ask us questions if you get stuck, ask other people taking the take-home interview for help, take an entire month to finish it, etc. As long you get it done, you know enough to be a valuable member of our team.
+Traditional interviews for joining a club usually try to gauge a student's willingness to learn and interest in the project by asking them verbal questions. This take-home interview accomplishes the same goal but allows you to work at your own pace and actually put your skills to use. You can use Google, ask us questions if you get stuck, ask other people taking the take-home interview for help, take an entire month to finish it, etc. As long you get it done, you know enough to be a valuable member of our team.
 
 Additionally, we usually receive a large influx of prospective members at the beginning of each academic year. With upwards of 30 candidates, it is not logistically possible to personally teach each person prerequisite programming knowledge without severely hindering productivity. Therefore, this article is necessary to streamline the process of working with prospective members. Once you're part of the team, communication will be more personal rather than streamlined.
 
@@ -18,11 +18,11 @@ While working through this article, you will:
 
 All six of these points are necessary requirements to become a member of our team.
 
-# 0. Install slack on mobile
-Find Slack in the app store/play store and install it on your phone. Turn notifications on. Remind me (the team lead) to add you to the slack channel if I haven't already. If you're working through this document outside of a meeting you can message us any questions you have either through direct message or a group channel.
+# 0. Install Slack on mobile
+Find Slack in the App Store/Play Store and install it on your phone. Turn notifications on. Remind me (the team lead) to add you to the Slack channel if I haven't already. If you're working through this document outside of a meeting, you can message us any questions you have either through direct message or a group channel.
 
 # 1. Using git and GitHub
-Using version control systems like git are absolutely necessary in any collaborative project. Unless you are already proficient in git please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp](https://github.com/kennyyu/bootcamp-git/wiki).
+Using version control systems like git are absolutely necessary in any collaborative project. Unless you are already proficient in git, please look at pages 1 - 10 and complete all exercises from this quick [git bootcamp](https://github.com/kennyyu/bootcamp-git/wiki).
 
 Proficiency in git means that you have experience using version control _in a collaborative project_. If you've only used `git add`, `git commit`, `git push`, do the git bootcamp.
 
@@ -84,4 +84,4 @@ Once you're done with all of these steps, you'll be prepared to make valuable co
 
 # 7. Optional - Set up the real simulator
 This is past the minimum to be part of the team but you'll probably have to get this done eventually anyway.
-Follow the steps in this [guide](https://github.com/NGCP/VTOL/wiki/Setting-up-your-simulator) to run quick scan with the master version of ArduCopter.
+Follow the steps in this [guide](https://github.com/NGCP/VTOL/wiki/Setting-up-your-simulator) to run Quick Scan with the master version of ArduCopter.
