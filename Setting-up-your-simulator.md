@@ -1,3 +1,6 @@
+## Motivation
+It is easy to set up a simulation with DroneKit by using DroneKit's simulator, DroneKit-SITL. However, this simulator is insufficient because it runs on ArduCopter 3.3, which is very outdated. As a result, DroneKit-SITL does not support GPS denied functionality, which is an effort that our team specializes in. It is therefore necessary to set up a simulator that runs on the master branch of ArduCopter, which is 3.7.
+
 We have two methods of setting up a simulator of ArduPilot's master branch. The first method is easier. The second method should be used if you cannot get the first method to work.
 
 # Method 1: Setting up [Ardupilot](https://github.com/dronekit/dronekit-sitl) simulator (easier)
