@@ -12,7 +12,7 @@
 * [Glossary](https://github.com/NGCP/VTOL/wiki/Glossary)
 
 ### Tutorials
-* [New Member Onboarding](https://github.com/NGCP/VTOL/wiki/New-Member-Onboarding)
+* [Onboarding / Take-Home Interview](https://github.com/NGCP/VTOL/wiki/Onboarding-&-Take-Home-Interview)
 * [Using git and GitHub](https://github.com/NGCP/VTOL/wiki/Using-git-and-github)
 * [Pixhawk and Raspberry Pi Setup](https://github.com/NGCP/VTOL/wiki/Pixhawk-and-Raspberry-Pi-Setup)
 * [Starting the Vehicle](https://github.com/NGCP/VTOL/wiki/Starting-the-Vehicle)
