@@ -12,7 +12,7 @@ In the Ubuntu terminal,
 3. sudo apt-get install python2.7
 4. sudo apt install python-pip
 5. pip install future
-Proceed to compiling the binary
+6. Proceed to compiling the binary
 
 ## Compiling the binary
 1. Clone the [ardupilot repository](https://github.com/ArduPilot/ardupilot). Cd into it.
@@ -24,8 +24,8 @@ Proceed to compiling the binary
 The vehicle can be connected to over TCP at port 5760. 
 1. Open QGroundControl. Go to Comm Links and add a TCP connection to 127.0.0.1, port 5760.
 2. QGroundControl will now connect to your simulated vehicle. In the vehicle settings (tab with cog wheel icon), go to Airframe and ensure that frame class is a Quad and the frame type is X.
-3. Go to Safety and make sure none of the arming checks are checkedc.
-4. Now the simulated vehicle is ready to fly with DroneKit. Execute whichever python script you need. The connection string that your script uses should be ""tcp:127.0.0.1:5763" if you still have QGroundControl connected to the vehicle, otherwise "tcp:127.0.0.1:5760."
+3. Go to Safety and make sure none of the arming checks are checked.
+4. Now the simulated vehicle is ready to fly with DroneKit. Execute whichever python script you need. The connection string that your script uses should be "tcp:127.0.0.1:5763" if you still have QGroundControl connected to the vehicle, otherwise "tcp:127.0.0.1:5760."
 
 # Method 2: Setting up a [Vagrant](https://www.vagrantup.com/intro/index.html) simulator
 
