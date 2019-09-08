@@ -17,4 +17,4 @@
 
 2. Take the propellers off and try to arm the vehicle with an RC controller. If that doesn't work, refer back to step 1 in the previous section.
 
-3. If things still don't work, call Lucas Young on his cell phone.
+3. If things still don't work, call Miles Cobb or Tiana Ton Nu on their cell phone.
