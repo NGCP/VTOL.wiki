@@ -20,6 +20,7 @@
 * [Example Send and Receive](https://github.com/NGCP/VTOL/wiki/Example-Send-and-Receive)
 * [Setting up your simulator](https://github.com/NGCP/VTOL/wiki/Setting-up-your-simulator)
 * [Editing the crontab](https://github.com/NGCP/VTOL/wiki/Editing-the-crontab)
+* [Usage Instructions](https://github.com/NGCP/VTOL/wiki/Usage-instructions)
 
 ### Function Documentation
 * [generateWaypoints()](https://github.com/NGCP/VTOL/wiki/generateWaypoints())
