@@ -15,6 +15,7 @@
 * [Onboarding / Take-Home Interview](https://github.com/NGCP/VTOL/wiki/Onboarding-&-Take-Home-Interview)
 * [Using git and GitHub](https://github.com/NGCP/VTOL/wiki/Using-git-and-github)
 * [Pixhawk and Raspberry Pi Setup](https://github.com/NGCP/VTOL/wiki/Pixhawk-and-Raspberry-Pi-Setup)
+* [3DR Solo](https://github.com/NGCP/VTOL/wiki/3DR-Solo)
 * [Starting the Vehicle](https://github.com/NGCP/VTOL/wiki/Starting-the-Vehicle)
 * [Example Send and Receive](https://github.com/NGCP/VTOL/wiki/Example-Send-and-Receive)
 * [Setting up your simulator](https://github.com/NGCP/VTOL/wiki/Setting-up-your-simulator)
