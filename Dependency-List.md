@@ -8,7 +8,7 @@ This is the version of Python we use. You can access the download page [here](ht
 
 DroneKit allows us communicate with the vehicle over MAVLink and helps us get parameters like state information, vehicle movement, etc. You can find documentation [here](http://python.dronekit.io/about/overview.html). 
 
-To install, run `sudo pip3 install dronekit`, and ensure you're downloading using Python 3.7, not Python 2.
+To install, run `pip3 install dronekit --user`, and ensure you're downloading using Python 3.7, not Python 2.
 
 You also need the DroneKit simulator, dronekit_sitl: `sudo pip3 install dronekit-sitl`
 
