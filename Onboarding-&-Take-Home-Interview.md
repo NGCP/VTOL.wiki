@@ -48,7 +48,7 @@ This (slightly modified) excerpt from DroneKit documentation that sums it up:
 
 The PixHawk flight controller is a piece of hardware on the VTOL that has access to its control system and navigation information (GPS, accelerometer, ...). The firmware running on the PixHawk is ArduPilot. Our software runs on a Raspberry Pi that is connected to the PixHawk, and they communicate with each other over MAVLink. DroneKit-Python provides an API for sending these MAVLink commands. These MAVLink commands allow us to directly control the autopilot firmware (ArduPilot) running on the vehicle.
 
-Now that you understand the idea, you can experiment with a simulated vehicle provided by DroneKit. Look at [this example](http://python.dronekit.io/examples/mission_basic.html) now. Read through every line of code except the functions get_location_metres and get_distance_metres. Run the code and examine the output. What is happening? How does ArduPilot and MAVLink fit into this?
+Now that you understand the idea, you can experiment with a simulated vehicle provided by DroneKit. Look at [this example](https://dronekit-python.readthedocs.io/en/latest/examples/mission_basic.html) now. Read through every line of code except the functions get_location_metres and get_distance_metres. Run the code and examine the output. What is happening? How does ArduPilot and MAVLink fit into this?
 
 # 5. Understand the architecture
 First, verify that you understand every term in the glossary.
