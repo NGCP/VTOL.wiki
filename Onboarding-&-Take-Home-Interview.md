@@ -32,7 +32,7 @@ Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and 
 Feel free to ask questions to make sure that you understand the project. When you're done, we may briefly verbally quiz you to make sure you know what we're working on.
 
 # 3. Setting up VTOL
-1. Install Python 2.7 and make sure you can use pip for Python 2.7. If you already have Python 3 installed, type pip in the terminal to check which version you have, you may be running pip for Python 3. In that case, run pip2 instead of pip.
+1. Install Python 3.7.4 and make sure you can use pip for Python 3.7.4. If you already have Python 2 installed, type pip in the terminal to check which version you have, you may be running pip for Python 2. In that case, run pip3 instead of pip.
 2. Go to the [Dependency List](https://github.com/NGCP/VTOL/wiki/Dependency-List) and install everything there.
 3. Fork the repository and clone it (go back and complete the [git tutorial](https://github.com/kennyyu/bootcamp-git/wiki) if you don't know what this means).
 
