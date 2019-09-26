@@ -10,7 +10,7 @@ DroneKit allows us communicate with the vehicle over MAVLink and helps us get pa
 
 To install, run `pip3 install dronekit --user`, and ensure you're downloading using Python 3.7, not Python 2.
 
-You also need the DroneKit simulator, dronekit_sitl: `sudo pip3 install dronekit-sitl`
+You also need the DroneKit simulator, dronekit_sitl: `pip3 install dronekit-sitl --user`
 
 ## NGCP's Xbee Python Library
 
@@ -36,7 +36,7 @@ To install, run `pip3 install opencv-python`
 
 pymavlink is a Python implementation of the MAVLink protocol, and you can find documentation [here](http://ardupilot.org/dev/docs/mavlink-commands.html). 
 
-To install, run `sudo pip3 install -U pymavlink`.
+To install, run `pip3 install --user pymavlink`.
 
 ## mavproxy 1.6.1
 
