@@ -49,6 +49,7 @@ To install, refer to [this installation page](https://ardupilot.github.io/MAVPro
 
 ## msgpack
 Used for compressing and decompressing JSON messages to/from GCS.
+
 `pip3 install msgpack`
 
 # Tools
