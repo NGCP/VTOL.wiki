@@ -12,7 +12,7 @@ To install, run `pip3 install dronekit --user`, and ensure you're downloading us
 
 You also need the DroneKit simulator, dronekit_sitl: `pip3 install dronekit-sitl --user`
 
-## NGCP's Xbee Python Library
+## Xbee Python Library
 
 We use the Digi-XBee Library. You can install it with `pip3 install digi-xbee`.
 
