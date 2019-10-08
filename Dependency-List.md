@@ -44,9 +44,6 @@ MAVProxy is a GC for UAV's. Find more information about it [here](https://ardupi
 
 To install, refer to [this installation page](https://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html). It has several dependencies - `wxPython`, `gnureadline`, `billiard`, `numpy pyparsing`. 
 
-## typing
-`pip3 install typing`
-
 ## msgpack
 Used for compressing and decompressing JSON messages to/from GCS.
 
