@@ -5,6 +5,7 @@ The VTOL is an aerial vehicle that can take off vertically as a quadcopter and t
 In the context of NGCP's rescue mission, the primary objective of the VTOL is to fly to the waiting UGV, and airlift the package containing the targets back to mission command while in communication with GCS. Our goal for this year is to enact this in a GPS denied environment.
 
 The VTOL team maintains several redundant levels of functionality, as we need to be able to run some MVP on demo day. These levels are the following:
+
 MVP (minimum viable product)
 * Autonomous takeoff, landing and navigation using GPS
 * Manual transition
