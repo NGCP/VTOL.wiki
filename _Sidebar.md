@@ -1,7 +1,6 @@
 ### Project Info
 * [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview)
 * [Detailed Search Architecture and Plan](https://github.com/NGCP/VTOL/wiki/Detailed-Search-Architecture-and-Plan)
-* [Guide Plan](https://github.com/NGCP/VTOL/wiki/Guide-Plan)
 * [Dependency List](https://github.com/NGCP/VTOL/wiki/Dependency-List)
 * [GCS JSON Message Formatting](https://github.com/NGCP/VTOL/wiki/GCS-JSON-Message-Formatting)
 * [Dronekit mission_basic.py](https://github.com/NGCP/VTOL/wiki/Dronekit---mission_basic.py)
