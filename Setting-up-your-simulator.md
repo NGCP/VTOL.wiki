@@ -5,8 +5,8 @@ It is easy to set up a simulation with DroneKit by using DroneKit's simulator, D
 
 ## Windows users
 Follow [these instructions](http://ardupilot.org/dev/docs/building-setup-windows-cygwin.html)
-Instead of selecting all the dependencies for cygwin, you may run the installer again (within cygwin from your VTOL directory) with
-./setup-x86_64 -P `awk 'NR==1{printf $1}{printf ",%s", $1}' simulator/packagelist`
+, but instead of selecting all the dependencies for cygwin, you may run the installer again (within cygwin from your VTOL directory) with
+`./setup-x86_64 -P "awk 'NR==1{printf $1}{printf ",%s", $1}' simulator/packagelist"`
 
 ## Mac or Linux users
 run sh setup.sh
