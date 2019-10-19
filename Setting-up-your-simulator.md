@@ -11,12 +11,12 @@ Follow [these instructions](http://ardupilot.org/dev/docs/building-setup-windows
 ## Mac or Linux users
 run sh setup.sh
 
-## Compiling the binary
+## Compiling the binary (windows only)
 1. Set vehicle to SITL `./waf configure --board sitl`
 2. Compile desired vehicle `./waf copter`
 
 ## Start your sim
-`./build/sitl/bin/arducopter -M Quad`   
+`.simulator/arducopter -M Quad`   
 The vehicle can be connected to over TCP at port 5760. 
 1. Open QGroundControl. Go to Comm Links and add a TCP connection to 127.0.0.1, port 5760.
 2. QGroundControl will now connect to your simulated vehicle. In the vehicle settings (tab with cog wheel icon)
