@@ -1,6 +1,4 @@
 # Concept
-* **Quick Scan** - A vehicle flies over the entire search area, finds POIs, and sends POIs to Mission Control. We are aiming for this vehicle to be a VTOL.
-* **Detailed Search** - A vehicle (likely quadcopter) receives POIs from MissionControl, flies directly to them, and hovers to perform a detailed search of the POI. This detailed search verifies whether the POI is a false positive and finds descriptive features about the POI (length/width/height).
 * **Thread** - Threads are a way for a program to divide (termed "split") itself into two or more simultaneously running tasks (taken from Wikipedia). In the case of Quick Scan, we divide autonomy and computer vision into two threads.
 # Hardware
 * **VTOL** - A Vertical Takeoff and Landing vehicle. A VTOL combines the functionality of a quadcopter with a fixed-wing airplane. It takes off vertically using rotors and then transitions to a fixed-wing plane once it reaches altitude.
