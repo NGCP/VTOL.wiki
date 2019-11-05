@@ -21,6 +21,5 @@
 * [Usage Instructions](https://github.com/NGCP/VTOL/wiki/Usage-instructions)
 
 ### Function Documentation
-* [generateWaypoints()](https://github.com/NGCP/VTOL/wiki/generateWaypoints())
 * [parse_json() and configs.json](https://github.com/NGCP/VTOL/wiki/parse_json()-and-configs.json)
 * [takeoff(), adds_mission(), land()](https://github.com/NGCP/VTOL/wiki/takeoff(),-adds_mission(),-land())
