@@ -32,9 +32,9 @@ Read [Project Overview](https://github.com/NGCP/VTOL/wiki/Project-Overview) and 
 Feel free to ask questions to make sure that you understand the project. When you're done, we may briefly verbally quiz you to make sure you know what we're working on.
 
 # 3. Setting up VTOL
+0. Fork the repository and clone it (go back and complete the [git tutorial](https://github.com/kennyyu/bootcamp-git/wiki) if you don't know what this means).
 1. Install Python 3.7.4 and make sure you can use pip for Python 3.7.4. If you already have Python 2 installed, type pip in the terminal to check which version you have, you may be running pip for Python 2. In that case, run pip3 instead of pip.
-2. Go to the [Dependency List](https://github.com/NGCP/VTOL/wiki/Dependency-List) and install everything there.
-3. Fork the repository and clone it (go back and complete the [git tutorial](https://github.com/kennyyu/bootcamp-git/wiki) if you don't know what this means).
+2. Run pip install -r requirements.txt
 
 # 4. Make your own simple autonomous vehicle script
 
@@ -53,20 +53,7 @@ Now that you understand the idea, you can experiment with a simulated vehicle pr
 # 5. Understand the architecture
 First, verify that you understand every term in the glossary.
 Open up VTOL in a text editor (we recommend Visual Studio Code).
-VTOL has multiple executables that share the same repository, because Quick Scan, Detailed Search, and Guide share overlapping code. We'll go through Quick Scan in this tutorial.
-
-The entry point of the Quick Scan executable is quick_scan.py, which contains its main(). 
-Run `python quick_scan.py`. By default, the program will run quick scan with vehicle simulation and communications simulation turned on. Read the console output carefully and try to figure out what everything in the console output means.
-
-Now, look at main() in quick_scan() and read the code, following the program's execution until it ends. To understand the code, you may have to refer to these documentation pages:
-* [parse_json() and configs.json](https://github.com/NGCP/VTOL/wiki/parse_json()-and-configs.json)
-* [Communications Simulation](https://github.com/NGCP/VTOL/wiki/Communications-Simulation)
-* [Generate waypoints](https://github.com/NGCP/VTOL/wiki/generateWaypoints())
-* [takeoff, adds_mission, and land](https://github.com/NGCP/VTOL/wiki/takeoff(),-adds_mission(),-land())
-
-Unfortunately we don't have a wiki page on the callback function. You can read a little about what a callback function for radio communication is [here](https://xbplib.readthedocs.io/en/latest/user_doc/communicating_with_xbee_devices.html#receive-data).
-
-Once again, feel free to ask questions along the way.
+Read through main.py in the src directory, if you have questions about this, please ask.
 
 # 6. Completing your first issue
 This is the final step where everything you've learned will be applied. 
