@@ -53,10 +53,10 @@ Used for compressing and decompressing JSON messages to/from GCS.
 
 Here are the tools that we use for development. They may or may not be necessary depending on what you're working on. The team lead should be familiar with every tool.
 
-## 3DR Solo mobile app
+* 3DR Solo mobile app
 
-## QGroundControl
+* QGroundControl
 
-## XCTU
+* XCTU
 
-## FlightGear simulator
+* FlightGear simulator
